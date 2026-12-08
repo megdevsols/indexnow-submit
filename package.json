@@ -1,0 +1,42 @@
+{
+  "name": "indexnow-submit",
+  "version": "0.1.0",
+  "description": "Tell Bing and other search engines about new and changed pages with IndexNow: from URLs, a list file or a whole sitemap. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "indexnow-submit": "bin/indexnow-submit.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "indexnow",
+    "seo",
+    "sitemap",
+    "bing",
+    "yandex",
+    "search-engine",
+    "indexing",
+    "cli"
+  ],
+  "author": "meggi dev (https://meggi-dev.github.io)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/megdevsols/indexnow-submit.git"
+  },
+  "homepage": "https://github.com/megdevsols/indexnow-submit#readme",
+  "bugs": {
+    "url": "https://github.com/megdevsols/indexnow-submit/issues"
+  }
+}
